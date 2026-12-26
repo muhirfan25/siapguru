@@ -24,7 +24,9 @@ import {
   Star,
   CheckCircle2,
   Zap,
-  ArrowRight
+  ArrowRight,
+  Timer,
+  CalendarRange
 } from 'lucide-react';
 import { SiapGuruLogo } from './SiapGuruLogo';
 import { KategoriMasaAktifView } from './KategoriMasaAktifView';
@@ -285,6 +287,32 @@ Mohon untuk konfirmasi dan aktivasi akun saya. Terima kasih!`;
                 <h3 className="text-xl font-bold text-slate-900 mb-2">Pabrik Soal AI</h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
                   Buat puluhan variasi soal latihan, Kuis, Sumatif (PG & Essay) lengkap dengan kunci jawaban dan rubrik penilaian.
+                </p>
+              </div>
+            </div>
+
+            {/* AI Feature 6: Alokasi Waktu */}
+            <div className="bg-white/95 backdrop-blur-sm border border-indigo-100 hover:border-indigo-300 hover:shadow-lg transition-all p-6 rounded-2xl shadow-xs group flex flex-col justify-between">
+              <div>
+                <div className="w-12 h-12 bg-gradient-to-tr from-blue-600 to-cyan-600 rounded-xl flex items-center justify-center text-white mb-4 shadow-md shadow-indigo-600/20 group-hover:scale-105 transition-transform">
+                  <Timer className="w-6 h-6" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-2">Alokasi Waktu</h3>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  Hitung rincian minggu efektif, minggu tidak efektif, dan distribusi jam pelajaran (JP) per semester secara otomatis dan akurat sesuai kalender pendidikan.
+                </p>
+              </div>
+            </div>
+
+            {/* AI Feature 7: Prosem Digital */}
+            <div className="bg-white/95 backdrop-blur-sm border border-indigo-100 hover:border-indigo-300 hover:shadow-lg transition-all p-6 rounded-2xl shadow-xs group flex flex-col justify-between">
+              <div>
+                <div className="w-12 h-12 bg-gradient-to-tr from-indigo-600 to-emerald-600 rounded-xl flex items-center justify-center text-white mb-4 shadow-md shadow-indigo-600/20 group-hover:scale-105 transition-transform">
+                  <CalendarRange className="w-6 h-6" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-2">Prosem Digital</h3>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  Susun Program Semester (Prosem) digital dengan pemetaan materi, alokasi jam, dan jadwal mingguan yang rapi, terstruktur, serta siap cetak kapan saja.
                 </p>
               </div>
             </div>

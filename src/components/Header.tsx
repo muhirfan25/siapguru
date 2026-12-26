@@ -23,6 +23,8 @@ const TAB_TITLES: Record<string, string> = {
   agenda: "Jurnal Agenda Mengajar",
   bimbingan: "Catatan Bimbingan Guru Wali",
   downloadperangkat: "Download Perangkat Ajar (Deep Learning)",
+  alokasi_waktu: "Alokasi Waktu",
+  prosem_digital: "Prosem Digital",
   perangkat_ai: "Generator Perangkat Ajar AI (Analisis CP, TP, ATP, Prota, Prosem, KKTP)",
   modulai: "Generator Modul Ajar AI (Deep Learning)",
   asistenai: "Asisten AI Pendamping Guru",

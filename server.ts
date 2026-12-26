@@ -787,14 +787,41 @@ KETENTUAN LAYOUT HTML:
 
   // Vite middleware setup
   if (process.env.NODE_ENV !== "production") {
-    const isHmrDisabled = process.env.DISABLE_HMR === "true";
     const vite = await createViteServer({
       server: { 
         middlewareMode: true,
-        hmr: isHmrDisabled ? false : undefined,
+        hmr: false,
       },
       appType: "spa",
     });
+
+    // Vite 6's client module still calls transport.connect() in middlewareMode even when hmr: false.
+    // Neutralize HMR WebSocket startup and send calls so dev mode never logs WebSocket or send-before-connect errors.
+    app.get("/@vite/client", async (_req, res, next) => {
+      try {
+        const result = await vite.transformRequest("/@vite/client");
+        if (!result?.code) return next();
+        const patched = result.code
+          .replace(
+            "transport.connect(createHMRHandler(handleMessage));",
+            "/* HMR WebSocket disabled in middleware mode */"
+          )
+          .replace(
+            /this\.transport\.send\(payload\)\.catch\(\(err\) => \{\s*this\.logger\.error\(err\);\s*\}\);/,
+            "/* HMR send disabled in middleware mode */"
+          )
+          .replace(
+            "if (!invokeableTransport.send) return;",
+            "return;"
+          );
+        res.setHeader("Content-Type", "application/javascript; charset=utf-8");
+        res.setHeader("Cache-Control", "no-store");
+        res.send(patched);
+      } catch {
+        next();
+      }
+    });
+
     app.use(vite.middlewares);
   } else {
     const distPath = path.join(process.cwd(), "dist");

@@ -3,7 +3,7 @@ import {
   Users, UserCheck, ShieldAlert, BookOpen, Clock, CalendarCheck, 
   Award, BookMarked, UsersRound, Settings, FileSpreadsheet, Key, LogOut,
   ChevronLeft, LayoutDashboard, BrainCircuit, Library, Briefcase, FileSignature, Sparkles, Plus, Lock, Building2, Trash2,
-  HardDriveDownload, FileText
+  HardDriveDownload, FileText, Timer, CalendarRange
 } from 'lucide-react';
 import { SiapGuruLogo } from './SiapGuruLogo';
 import { PWAInstallButton } from './PWAInstallButton';
@@ -40,6 +40,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
       { id: 'mapel', label: 'Mata Pelajaran', icon: BookOpen },
 
       { isHeader: true, label: 'KECERDASAN BUATAN (AI)' },
+      { id: 'alokasi_waktu', label: 'Alokasi Waktu', icon: Timer, highlight: true },
+      { id: 'prosem_digital', label: 'Prosem Digital', icon: CalendarRange, highlight: true },
       { id: 'generator_perangkat_ai', label: 'AI Generator Perangkat', icon: Library, highlight: true },
       { id: 'modul_ajar_ai', label: 'AI Modul Ajar', icon: BrainCircuit, highlight: true },
       { id: 'asisten_ai', label: 'AI Asisten Guru', icon: Sparkles, highlight: true },
@@ -67,6 +69,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
       { id: 'dashboard', label: 'Beranda Guru', icon: LayoutDashboard },
       
       { isHeader: true, label: 'KECERDASAN BUATAN (AI)' },
+      { id: 'alokasi_waktu', label: 'Alokasi Waktu', icon: Timer, highlight: true },
+      { id: 'prosem_digital', label: 'Prosem Digital', icon: CalendarRange, highlight: true },
       { id: 'generator_perangkat_ai', label: 'AI Generator Perangkat', icon: Library, highlight: true },
       { id: 'modul_ajar_ai', label: 'AI Modul Ajar', icon: BrainCircuit, highlight: true },
       { id: 'asisten_ai', label: 'AI Asisten Guru', icon: Sparkles, highlight: true },

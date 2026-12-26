@@ -416,6 +416,30 @@ export default function App() {
             />
           )}
 
+          {activeTab === "alokasi_waktu" && (
+            <div className="w-full h-full min-h-[calc(100vh-140px)] flex flex-col bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden">
+              <iframe 
+                src="https://alokasiwaktu.vercel.app/" 
+                className="w-full flex-1 border-0 min-h-[600px]" 
+                title="Alokasi Waktu"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          )}
+
+          {activeTab === "prosem_digital" && (
+            <div className="w-full h-full min-h-[calc(100vh-140px)] flex flex-col bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden">
+              <iframe 
+                src="https://prosemdigital.vercel.app/" 
+                className="w-full flex-1 border-0 min-h-[600px]" 
+                title="Prosem Digital"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          )}
+
           {activeTab === "generator_perangkat_ai" && <GeneratorPerangkatAjarAIView config={config} />}
 
           {activeTab === "modul_ajar_ai" && <ModulAjarAIView config={config} />}
@@ -545,12 +569,12 @@ export default function App() {
           <button
             onClick={() => setActiveTab("modul_ajar_ai")}
             className={`flex flex-col items-center justify-center min-w-[56px] py-1 px-2 rounded-xl transition-all active:scale-90 ${
-              activeTab === "generator_perangkat_ai" || activeTab === "modul_ajar_ai" || activeTab === "asisten_ai" || activeTab === "bahanajar" || activeTab === "pabriksoal"
+              activeTab === "alokasi_waktu" || activeTab === "prosem_digital" || activeTab === "generator_perangkat_ai" || activeTab === "modul_ajar_ai" || activeTab === "asisten_ai" || activeTab === "bahanajar" || activeTab === "pabriksoal"
                 ? "text-amber-500 dark:text-amber-400 font-bold"
                 : "text-slate-500 dark:text-slate-400 hover:text-amber-500 dark:hover:text-amber-400"
             }`}
           >
-            <Sparkles className={`w-5 h-5 ${activeTab === "generator_perangkat_ai" || activeTab === "modul_ajar_ai" || activeTab === "asisten_ai" || activeTab === "bahanajar" || activeTab === "pabriksoal" ? "scale-110 text-amber-500" : ""}`} />
+            <Sparkles className={`w-5 h-5 ${activeTab === "alokasi_waktu" || activeTab === "prosem_digital" || activeTab === "generator_perangkat_ai" || activeTab === "modul_ajar_ai" || activeTab === "asisten_ai" || activeTab === "bahanajar" || activeTab === "pabriksoal" ? "scale-110 text-amber-500" : ""}`} />
             <span className="text-[10px] mt-0.5 tracking-tight truncate">Asisten AI</span>
           </button>
 
