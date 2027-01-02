@@ -125,7 +125,7 @@ Mohon untuk konfirmasi dan proses aktivasi akun sekolah/guru saya. Terima kasih!
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
           
-          {/* 1. Paket 30 Hari - Rp 29.999 */}
+          {/* 1. Paket 30 Hari - Rp 14.900 */}
           <div className="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm hover:shadow-xl hover:border-blue-400 transition-all flex flex-col justify-between relative group">
             <div>
               <div className="flex items-center justify-between mb-4">
@@ -144,7 +144,7 @@ Mohon untuk konfirmasi dan proses aktivasi akun sekolah/guru saya. Terima kasih!
 
               <div className="mb-6 pb-5 border-b border-slate-100">
                 <div className="flex items-baseline gap-1">
-                  <span className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">Rp 29.999</span>
+                  <span className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">Rp 14.900</span>
                 </div>
                 <div className="text-slate-500 text-xs font-medium mt-1">
                   Masa aktif: 30 hari kalender
@@ -172,22 +172,22 @@ Mohon untuk konfirmasi dan proses aktivasi akun sekolah/guru saya. Terima kasih!
             </div>
 
             <button
-              onClick={() => handleOpenBuyModal("Masa Aktif 30 Hari - Rp 29.999")}
+              onClick={() => handleOpenBuyModal("Masa Aktif 30 Hari - Rp 14.900")}
               className="w-full py-3.5 px-4 bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-800 font-bold rounded-xl text-center text-xs sm:text-sm transition-all shadow-xs cursor-pointer"
             >
               Beli Paket 30 Hari
             </button>
           </div>
 
-          {/* 2. Paket 6 Bulan - Rp 49.999 */}
+          {/* 2. Paket 6 Bulan (1 Semester) - Rp 24.900 (Promo Januari) */}
           <div className="bg-white rounded-3xl p-6 sm:p-7 border border-indigo-200 shadow-sm hover:shadow-xl hover:border-indigo-400 transition-all flex flex-col justify-between relative group">
             <div>
               <div className="flex items-center justify-between mb-4">
                 <span className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold uppercase tracking-wider">
                   1 Semester
                 </span>
-                <span className="text-xs text-indigo-600 font-bold bg-indigo-50 px-2.5 py-0.5 rounded-full border border-indigo-200">
-                  180 Hari
+                <span className="text-xs text-rose-700 font-bold bg-rose-50 px-2.5 py-0.5 rounded-full border border-rose-200">
+                  Promo Januari
                 </span>
               </div>
 
@@ -197,11 +197,15 @@ Mohon untuk konfirmasi dan proses aktivasi akun sekolah/guru saya. Terima kasih!
               </p>
 
               <div className="mb-6 pb-5 border-b border-slate-100">
-                <div className="flex items-baseline gap-1">
-                  <span className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">Rp 49.999</span>
+                <div className="flex items-baseline gap-2 flex-wrap">
+                  <span className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">Rp 24.900</span>
+                  <span className="text-sm font-semibold text-slate-400 line-through">Rp 34.900</span>
                 </div>
                 <div className="text-slate-500 text-xs font-medium mt-1">
-                  Masa aktif: 6 bulan (1 semester)
+                  Masa aktif: 6 bulan (1 semester / 180 hari)
+                </div>
+                <div className="mt-2.5 px-3 py-2 rounded-xl bg-amber-50 border border-amber-200 text-[11px] text-amber-900 leading-snug">
+                  <strong className="font-bold">Promosi selama Januari.</strong> Harga normal bulan berikutnya 1 semester: <strong className="font-bold">Rp 34.900</strong>.
                 </div>
               </div>
 
@@ -226,7 +230,7 @@ Mohon untuk konfirmasi dan proses aktivasi akun sekolah/guru saya. Terima kasih!
             </div>
 
             <button
-              onClick={() => handleOpenBuyModal("Masa Aktif 6 Bulan - Rp 49.999")}
+              onClick={() => handleOpenBuyModal("Masa Aktif 6 Bulan (1 Semester) - Rp 24.900 (Promo Januari)")}
               className="w-full py-3.5 px-4 bg-indigo-50 hover:bg-indigo-600 hover:text-white text-indigo-700 font-bold rounded-xl text-center text-xs sm:text-sm transition-all shadow-xs cursor-pointer"
             >
               Beli Paket 6 Bulan
@@ -519,8 +523,8 @@ Mohon untuk konfirmasi dan proses aktivasi akun sekolah/guru saya. Terima kasih!
                   onChange={(e) => setRegData({...regData, paket: e.target.value})}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none font-medium bg-white"
                 >
-                  <option value="Masa Aktif 30 Hari - Rp 29.999">Masa Aktif 30 Hari — Rp 29.999</option>
-                  <option value="Masa Aktif 6 Bulan - Rp 49.999">Masa Aktif 6 Bulan (1 Semester) — Rp 49.999</option>
+                  <option value="Masa Aktif 30 Hari - Rp 14.900">Masa Aktif 30 Hari — Rp 14.900</option>
+                  <option value="Masa Aktif 6 Bulan (1 Semester) - Rp 24.900 (Promo Januari)">Masa Aktif 6 Bulan (1 Semester) — Rp 24.900 (Promo Januari • Normal Rp 34.900)</option>
                   <option value="Masa Aktif 1 Tahun - Rp 100.000">Masa Aktif 1 Tahun (1 Tahun Ajaran) — Rp 100.000 (Populer)</option>
                   <option value="Aktif Lifetime (Permanen) - Rp 149.999">Aktif Lifetime (Permanen / Sekali Bayar) — Rp 149.999</option>
                 </select>

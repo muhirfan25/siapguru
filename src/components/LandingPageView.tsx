@@ -715,8 +715,8 @@ Mohon untuk konfirmasi dan aktivasi akun saya. Terima kasih!`;
                 <div>
                   <label className="block text-sm font-semibold text-slate-700 mb-1">Pilihan Paket Masa Aktif</label>
                   <select required value={regData.paket} onChange={(e) => setRegData({...regData, paket: e.target.value})} className="w-full px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-100 transition-all text-sm cursor-pointer">
-                    <option value="Masa Aktif 30 Hari - Rp 29.999">Masa Aktif 30 Hari — Rp 29.999</option>
-                    <option value="Masa Aktif 6 Bulan - Rp 49.999">Masa Aktif 6 Bulan (1 Semester) — Rp 49.999</option>
+                    <option value="Masa Aktif 30 Hari - Rp 14.900">Masa Aktif 30 Hari — Rp 14.900</option>
+                    <option value="Masa Aktif 6 Bulan (1 Semester) - Rp 24.900 (Promo Januari)">Masa Aktif 6 Bulan (1 Semester) — Rp 24.900 (Promo Januari • Normal Rp 34.900)</option>
                     <option value="Masa Aktif 1 Tahun - Rp 100.000">Masa Aktif 1 Tahun (1 Tahun Ajaran) — Rp 100.000</option>
                     <option value="Aktif Lifetime (Permanen) - Rp 149.999">Aktif Lifetime (Permanen / Sekali Bayar) — Rp 149.999</option>
                     <option value="Uji Coba 1 Jam (Demo Singkat)">Uji Coba 1 Jam (Demo Singkat Evaluasi)</option>
